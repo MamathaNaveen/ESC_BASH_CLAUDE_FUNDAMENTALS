@@ -46,7 +46,8 @@ git init
 echo "# Notes" > notes.md
 git add notes.md
 git commit -m "initial commit"
-echo "- remember to review diffs before committing" >> notes.mdgit config user.email "you@example.com"
+echo "- remember to review diffs before committing" >> notes.md
+git config user.email "you@example.com"
 git config user.name "Lab User"
 cd /root/gitproj && claude
 Stage the change to notes.md and commit it with a clear message based on the diff.
